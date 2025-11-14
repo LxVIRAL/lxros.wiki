@@ -4,7 +4,7 @@
 This page documents the Python interface of LxROS.
 
 For an overview of the project, see:
-- [[LxROS Overview]]
+- LxROS Overview: [[Home]]
 
 For C++ bindings, see:
 - [[C++ API]]
