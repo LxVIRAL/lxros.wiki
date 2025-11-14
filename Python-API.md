@@ -7,7 +7,7 @@ For an overview of the project, see:
 - [[LxROS Overview|Home]]
 
 For C++ bindings, see:
-- [[C++ API]]
+- [[C++ API|Cpp API]]
 
 ---
 
