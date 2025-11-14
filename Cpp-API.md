@@ -3,7 +3,7 @@
 This page documents the current C++ interface of LxROS.
 
 For an overview of the project, see:
-- [[LxROS Overview]]
+- [[LxROS Overview|Home]]
 
 For the Python bindings, see:
 - [[Python API]]
