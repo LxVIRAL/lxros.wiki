@@ -12,7 +12,7 @@ The goal is practical: streamline early prototyping while keeping full access to
 
 Separate pages describe the APIs in detail: 
 - [[Python API]] 
-- [[Cpp API]] 
+- [[C++ API|Cpp API]] 
 - [[Design Notes]] 
 --- 
 ## Concept 
@@ -118,6 +118,6 @@ A thin wrapper around a ROS 2 node. It provides convenience functions for publis
 --- 
 ## Next Pages 
 - [[Python API]] 
-- [[C++ API]] 
+- [[C++ API|Cpp API]] 
 - [[Design Notes]] 
 - [[Examples]]
