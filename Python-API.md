@@ -620,4 +620,4 @@ gain = node.get_param("gain", type=float)
 
 ---
 
-Next recommended page: [[C++ API]].
+Next recommended page: [[C++ API|Cpp API]].
