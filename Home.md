@@ -12,7 +12,7 @@ The goal is practical: streamline early prototyping while keeping full access to
 
 Separate pages describe the APIs in detail: 
 - [[Python API]] 
-- [[C++ API]] 
+- [[Cpp API]] 
 - [[Design Notes]] 
 --- 
 ## Concept 
