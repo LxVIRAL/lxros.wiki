@@ -4,9 +4,9 @@ This page documents the Python launch utilities in `lxros.launch`.
 They simplify the creation of ROS 2 launch files using concise helper functions and predictable conventions.
 
 For the rest of LxROS, see:
-- [[LxROS Overview]]
+- [[LxROS Overview|Home]]
 - [[Python API]]
-- [[C++ API]]
+- [[C++ API|Cpp API]]
 - [[Design Notes]]
 
 ---
